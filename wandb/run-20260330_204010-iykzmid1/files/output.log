@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforce_baseline.py", line 343, in <module>
+    train(lr, writer, experiment, gamma)
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforce_baseline.py", line 248, in train
+    loss.backward()
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: Found dtype Double but expected Float
+Traceback (most recent call last):
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforce_baseline.py", line 343, in <module>
+    train(lr, writer, experiment, gamma)
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforce_baseline.py", line 248, in train
+    loss.backward()
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: Found dtype Double but expected Float

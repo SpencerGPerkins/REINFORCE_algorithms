@@ -1,0 +1,23 @@
+{
+  "os": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2026-03-28T10:46:46.531414Z",
+  "args": [
+    "--exp",
+    "2",
+    "--lr",
+    "0.001",
+    "--gamma",
+    "0.99",
+    "--gae_lambda",
+    "0.9"
+  ],
+  "program": "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforceBASE.py",
+  "codePath": "reinforceBASE.py",
+  "codePathLocal": "reinforceBASE.py",
+  "email": "spencer.perkins8a@gmail.com",
+  "root": "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1",
+  "host": "thinkrad2",
+  "executable": "/home/spencer/.virtualenvs/RL_class/bin/python3",
+  "writerId": "a4z0e8ouk18u7o6ld1ugi4plbebd2b1n"
+}

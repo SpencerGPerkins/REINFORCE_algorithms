@@ -1,0 +1,46 @@
+{
+  "os": "Linux-6.8.0-106-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2026-03-30T11:51:34.514738Z",
+  "args": [
+    "--exp",
+    "1",
+    "--lr",
+    "0.001",
+    "--gamma",
+    "0.99",
+    "--gae_lambda",
+    "0.9"
+  ],
+  "program": "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforce.py",
+  "codePath": "reinforce.py",
+  "codePathLocal": "reinforce.py",
+  "email": "spencer.perkins8a@gmail.com",
+  "root": "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1",
+  "host": "thinkrad2",
+  "executable": "/home/spencer/.virtualenvs/RL_class/bin/python3",
+  "cpu_count": 14,
+  "cpu_count_logical": 20,
+  "gpu": "NVIDIA RTX A500 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "463303442432",
+      "used": "188849598464"
+    }
+  },
+  "memory": {
+    "total": "33281708032"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA RTX A500 Laptop GPU",
+      "memoryTotal": "4294967296",
+      "cudaCores": 2048,
+      "architecture": "Ampere",
+      "uuid": "GPU-7357d3f4-1600-3d58-6159-9bb9c76312d4"
+    }
+  ],
+  "cudaVersion": "12.8",
+  "writerId": "r302dzia39mfwc6rja643e5354jwiggo"
+}

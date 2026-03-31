@@ -1,0 +1,8 @@
+# REINFORCE
+./run.sh reinforce 1 0.001 0.99 0.9
+
+# REINFORCE + BASELINE
+./run.sh reinforce_baseline 1 0.001 0.99 0.9
+
+REINFORCE + GAE
+./run.sh reinforce_gae 1 0.001 0.99 0.9

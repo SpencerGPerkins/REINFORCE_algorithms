@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforceBASE.py", line 302, in <module>
+    train(lr, writer, experiment, gamma)
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforceBASE.py", line 174, in train
+    optimizer = optim.Adam(model.parameters(), lr=lr)
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/optim/adam.py", line 58, in __init__
+    if not 0.0 <= lr:
+TypeError: '<=' not supported between instances of 'float' and 'str'
+Traceback (most recent call last):
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforceBASE.py", line 302, in <module>
+    train(lr, writer, experiment, gamma)
+  File "/home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforceBASE.py", line 174, in train
+    optimizer = optim.Adam(model.parameters(), lr=lr)
+  File "/home/spencer/.virtualenvs/RL_class/lib/python3.10/site-packages/torch/optim/adam.py", line 58, in __init__
+    if not 0.0 <= lr:
+TypeError: '<=' not supported between instances of 'float' and 'str'

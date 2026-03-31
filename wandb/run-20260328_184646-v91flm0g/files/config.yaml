@@ -1,0 +1,47 @@
+_wandb:
+    value:
+        cli_version: 0.25.1
+        e:
+            a4z0e8ouk18u7o6ld1ugi4plbebd2b1n:
+                args:
+                    - --exp
+                    - "2"
+                    - --lr
+                    - "0.001"
+                    - --gamma
+                    - "0.99"
+                    - --gae_lambda
+                    - "0.9"
+                codePath: reinforceBASE.py
+                codePathLocal: reinforceBASE.py
+                email: spencer.perkins8a@gmail.com
+                executable: /home/spencer/.virtualenvs/RL_class/bin/python3
+                host: thinkrad2
+                os: Linux-6.8.0-90-generic-x86_64-with-glibc2.35
+                program: /home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforceBASE.py
+                python: CPython 3.10.12
+                root: /home/spencer/Documents/PhD_semester_1/classes/RL/hw1
+                startedAt: "2026-03-28T10:46:46.531414Z"
+                writerId: a4z0e8ouk18u7o6ld1ugi4plbebd2b1n
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 13
+                - 16
+            "4": 3.10.12
+            "5": 0.25.1
+            "12": 0.25.1
+            "13": linux-x86_64
+env:
+    value: LunarLander-v3
+gamma:
+    value: 0.99
+learning_rate:
+    value: "0.001"
+optimizer:
+    value: Adam

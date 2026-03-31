@@ -1,0 +1,65 @@
+_wandb:
+    value:
+        cli_version: 0.25.1
+        e:
+            1fb2rnedk961nhmq0v0kh10gsiuftdij:
+                args:
+                    - --exp
+                    - "1"
+                    - --lr
+                    - "0.001"
+                    - --gamma
+                    - "0.99"
+                    - --gae_lambda
+                    - "0.9"
+                codePath: reinforce.py
+                codePathLocal: reinforce.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "463303442432"
+                        used: "188691136512"
+                email: spencer.perkins8a@gmail.com
+                executable: /home/spencer/.virtualenvs/RL_class/bin/python3
+                gpu: NVIDIA RTX A500 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 2048
+                      memoryTotal: "4294967296"
+                      name: NVIDIA RTX A500 Laptop GPU
+                      uuid: GPU-7357d3f4-1600-3d58-6159-9bb9c76312d4
+                host: thinkrad2
+                memory:
+                    total: "33281658880"
+                os: Linux-6.8.0-90-generic-x86_64-with-glibc2.35
+                program: /home/spencer/Documents/PhD_semester_1/classes/RL/hw1/reinforce.py
+                python: CPython 3.10.12
+                root: /home/spencer/Documents/PhD_semester_1/classes/RL/hw1
+                startedAt: "2026-03-28T10:35:55.612841Z"
+                writerId: 1fb2rnedk961nhmq0v0kh10gsiuftdij
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 1
+                - 13
+                - 16
+            "4": 3.10.12
+            "5": 0.25.1
+            "12": 0.25.1
+            "13": linux-x86_64
+env:
+    value: CartPole-v1
+gamma:
+    value: 0.99
+learning_rate:
+    value: 0.001
+optimizer:
+    value: Adam
